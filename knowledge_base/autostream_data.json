@@ -1,0 +1,108 @@
+{
+  "company": {
+    "name": "AutoStream",
+    "tagline": "Automated Video Editing Tools for Content Creators",
+    "description": "AutoStream is a SaaS platform that provides AI-powered automated video editing tools designed specifically for content creators on YouTube, Instagram, TikTok, and more.",
+    "website": "https://autostream.io",
+    "support_email": "support@autostream.io",
+    "sales_email": "sales@autostream.io"
+  },
+  "plans": [
+    {
+      "id": "basic",
+      "name": "Basic Plan",
+      "price_monthly": 29,
+      "currency": "USD",
+      "billing": "per month",
+      "features": [
+        "10 videos per month",
+        "720p resolution output",
+        "Auto-trim and cut tools",
+        "Basic transitions and effects",
+        "Email support (business hours)"
+      ],
+      "videos_per_month": 10,
+      "max_resolution": "720p",
+      "ai_captions": false,
+      "support_247": false
+    },
+    {
+      "id": "pro",
+      "name": "Pro Plan",
+      "price_monthly": 79,
+      "currency": "USD",
+      "billing": "per month",
+      "features": [
+        "Unlimited videos per month",
+        "4K Ultra HD resolution output",
+        "AI-generated captions and subtitles",
+        "Advanced AI editing tools",
+        "Priority 24/7 support",
+        "Custom branding & watermarks",
+        "Multi-platform export presets"
+      ],
+      "videos_per_month": "unlimited",
+      "max_resolution": "4K",
+      "ai_captions": true,
+      "support_247": true
+    }
+  ],
+  "policies": {
+    "refund_policy": {
+      "summary": "No refunds after 7 days.",
+      "details": [
+        "Full refund available if requested within 7 days of purchase.",
+        "No refunds are issued after the 7-day window.",
+        "Contact support@autostream.io for refund requests within the eligible period."
+      ],
+      "refund_window_days": 7
+    },
+    "support_policy": {
+      "summary": "24/7 support is available only on the Pro plan.",
+      "details": [
+        "Basic plan users receive email support during business hours (Mon–Fri, 9am–6pm EST).",
+        "Pro plan users get access to 24/7 priority support via chat and email.",
+        "All users can access the AutoStream Help Center and documentation."
+      ],
+      "support_247_plans": ["pro"]
+    },
+    "cancellation_policy": {
+      "summary": "Cancel anytime. No lock-in contracts.",
+      "details": [
+        "You may cancel your subscription at any time from your account settings.",
+        "Access continues until the end of the current billing period.",
+        "No cancellation fees apply."
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "question": "What platforms can I publish to?",
+      "answer": "AutoStream supports direct export to YouTube, Instagram, TikTok, Facebook, and Twitter/X. You can also download MP4 files for any other platform."
+    },
+    {
+      "question": "Can I upgrade from Basic to Pro?",
+      "answer": "Yes, you can upgrade anytime. The price difference will be prorated for the remaining billing period."
+    },
+    {
+      "question": "Does AutoStream work for YouTube creators?",
+      "answer": "Absolutely! AutoStream is optimized for YouTube creators with YouTube-specific presets, thumbnail suggestions, and chapter auto-detection."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "We offer a 7-day free trial on the Pro plan so you can experience the full feature set before committing."
+    },
+    {
+      "question": "What is AI captions?",
+      "answer": "AI captions automatically transcribes your video audio and generates accurate subtitles/captions in multiple languages. This is exclusive to the Pro plan."
+    }
+  ],
+  "use_cases": [
+    "YouTube video editing and publishing",
+    "Instagram Reels creation",
+    "TikTok short-form video automation",
+    "Podcast video clips",
+    "Online course content",
+    "Brand and marketing videos"
+  ]
+}

@@ -1,0 +1,77 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env_backup/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# ==========================
+# Environment & Secrets
+# ==========================
+.env
+*.env
+!.env.example
+
+# ==========================
+# Project-specific
+# ==========================
+leads.json
+
+# ==========================
+# Jupyter / IPython
+# ==========================
+.ipynb_checkpoints/
+*.ipynb
+
+# ==========================
+# IDEs & Editors
+# ==========================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.sublime-workspace
+*.sublime-project
+
+# ==========================
+# OS-generated files
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================
+# Logs & Temp files
+# ==========================
+*.log
+*.tmp
+*.bak
+*.swp
+
+# ==========================
+# Testing & Coverage
+# ==========================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
